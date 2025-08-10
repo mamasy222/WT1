@@ -1,0 +1,15 @@
+# Placeholder for iOS Application
+# An iOS developer would use this file to manage dependencies (Pods).
+
+# Uncomment the next line to define a global platform for your project
+platform :ios, '15.0'
+
+target 'EbankApp' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for EbankApp
+  # Example:
+  # pod 'Alamofire', '~> 5.4'
+
+end
